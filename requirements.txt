@@ -1,0 +1,13 @@
+numpy>=2.0
+pandas>=2.2
+torch>=2.6
+xarray>=2024.10
+netCDF4>=1.7
+pyarrow>=15
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.10
+seaborn>=0.13
+geopandas>=1.0
+Pillow>=10
+jupyterlab>=4
